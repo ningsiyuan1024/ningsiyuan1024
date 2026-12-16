@@ -1,10 +1,10 @@
-这里是 Sylan，欢迎来到我的主页。我目前的关注于[下一代 Agent 范式](#我关注的方向)：Always-on Agents / Self-evolving Agents / Proactive Agents / Multi-Agent Collaboration的技术实现和产品化表达。
+这里是 Sylan，欢迎来到我的主页。我目前关注[下一代 Agent 范式](#研究兴趣)的技术实现和产品化，主要方向包括 Always-on Agents、Self-evolving Agents、Proactive Agents 和 Multi-Agent Collaboration。
 
 正在积极参与开源社区中的相关项目。
 
 我很喜欢我在北京来也科技的第一份正式工作。我作为新人加入了一个既有深厚企业业务经验、又非常 AI Native 的团队。我参与了桌面办公 Agent 的研发、7×24 小时 AI Coding 软件工厂的建设，以及 Computer Use 相关的后训练等等。
 
-- [AI Coding 工程实践](https://github.com/ningsiyuan1024/ai-coding-engineering) · 我的Agentic Engineering阅读精选和实践探索。
+- [Agentic Engineering](https://github.com/ningsiyuan1024/agentic-engineering) · 结合真实 PR 和复现实验，研究团队使用 Coding Agent 后的验证、返工和维护成本。
 
 我本科在山东大学物理系，受到深度学习浪潮的感召，我兼修了人工智能的学位。
 
@@ -14,7 +14,7 @@
 
 我会从攀岩、摄影这些生活里的爱好中寻找灵感，用 Vibe Coding 做一些有趣的 AI 产品 Demo。我做得最成功的一款产品叫「天赋商业化」，帮助人们把兴趣和才华做成自己的产品。账号有 2 万多位关注者，产品有 2,000 多位付费用户、500 多位订阅用户。我非常喜欢看到人们把自己的独特之处做成产品，得到别人真金白银的认可。
 
-- [Talent to Product](https://github.com/ningsiyuan1024/talent-to-product) · 将兴趣和热爱变成事业。
+- [Talent2Business](https://github.com/ningsiyuan1024/ai-talent-demo) · 从一次访谈开始，梳理个人特长，给服务定价，把经验做成产品。
 - [AI 公司地图](https://ningsiyuan1024.github.io/ai-company-map/) · 按城市和方向找 AI 团队，也能找到对应的招聘入口。
 - [Photo2Memory](https://github.com/ningsiyuan1024/photo2memory) · 收集把旅行照片做成纸刊、记忆三联画的方法和案例。
 
